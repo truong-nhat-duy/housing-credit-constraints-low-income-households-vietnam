@@ -4,7 +4,7 @@
 
 Master's thesis topic registration (UEH): how housing-credit constraints relate to the housing cost burden of urban households in Vietnam, with attention to the "missing middle" of low-income households. Contents: LaTeX proposal and manuscript (`01. de cuong & bai viet`), Stata code for the Heckman selection specifications (`10. Bai nop/01. code stata`), variable dictionary and logs.
 
-**Author:** Truong Nhat Duy (Truong Nhat Duy), University of Economics Ho Chi Minh City (UEH).
+**Author:** Trương Nhật Duy (Truong Nhat Duy), University of Economics Ho Chi Minh City (UEH).
 
 **Period:** Dec 2025 - Apr 2026 (master's thesis topic registration, UEH). Dates are taken from file timestamps.
 
